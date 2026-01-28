@@ -4,10 +4,10 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 import progettiSpring.simpleCrud.model.Utente;
-import java.util.List;
 
 
-@Repository 
+
+@Repository // segna il ruolo all'interfaccia e serve a dire che deve fare il crud
 public interface IRepoUtente extends JpaRepository<Utente, Integer>{
 	//save(T t) sia inserisci sia modifica
 	
